@@ -307,19 +307,32 @@ figcaption { margin-top: 10px; color: var(--muted); font-weight: 500; }
 
 @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 
-/* Motes: soft pastel dots drifting up the hero --------------------- */
-.motes { position: absolute; inset: 0 0 auto 0; height: min(100vh, 860px); pointer-events: none; overflow: hidden; }
+/* Motes: soft pastel dots drifting up behind the content ------------- */
+.motes { position: absolute; inset: 0; z-index: 0; container-type: size; pointer-events: none; overflow: hidden; }
+.hero > .motes { bottom: auto; height: min(100vh, 860px); }
+.hero > .wrap, .band > .wrap, .postcard-body, .imprint, .credits { position: relative; z-index: 1; }
 .motes i {
     position: absolute; bottom: -12px; left: var(--x); width: calc(var(--s) * 2.4); height: calc(var(--s) * 2.4); border-radius: 50%;
-    background: var(--lav-d); opacity: 0; animation: rise var(--d) linear var(--w) infinite;
+    background: var(--bar, var(--lav-d)); opacity: 0; animation: rise var(--d) linear var(--w) infinite;
 }
-.motes i:nth-child(3n + 1) { background: var(--peach-d); }
-.motes i:nth-child(3n + 2) { background: var(--mint-d); }
+.band .motes i { width: calc(var(--s) * 3.6); height: calc(var(--s) * 3.6); }
+.hero .motes i:nth-child(3n) { background: var(--lav-d); }
+.hero .motes i:nth-child(3n + 1) { background: var(--peach-d); }
+.hero .motes i:nth-child(3n + 2) { background: var(--mint-d); }
+.postcard .motes i { background: var(--pink-d); }
+.postcard .motes i:nth-child(3n + 1) { background: var(--butter-d); }
+.postcard .motes i:nth-child(3n + 2) { background: var(--lav-d); }
 @keyframes rise {
     0% { opacity: 0; transform: translate(0, 0); }
     15% { opacity: 0.85; }
-    100% { opacity: 0; transform: translate(var(--dx), -90vh); }
+    100% { opacity: 0; transform: translate(var(--dx), -90vh); transform: translate(var(--dx), -100cqh); }
 }
+
+/* Click burst: a pop of dots from the pointer ----------------------- */
+.burst { position: fixed; z-index: 200; width: 9px; height: 9px; margin: -4.5px 0 0 -4.5px; border-radius: 50%; pointer-events: none; }
+
+/* Counting numbers keep a steady width while they tick ---------------- */
+.num { font-variant-numeric: tabular-nums; }
 
 /* Entrance ------------------------------------------------------------ */
 .js .reveal {

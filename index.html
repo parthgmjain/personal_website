@@ -8,16 +8,26 @@
         <script>document.documentElement.classList.add('js');</script>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
         <link rel="stylesheet" href="styles.css">
     </head>
     <body>
         <a class="skip" href="#main">Skip to content</a>
 
+        <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+            <defs>
+                <symbol id="g-wind" viewBox="0 0 24 24"><path d="M3 8h11a3 3 0 1 0-3-3M3 13h16a3 3 0 1 1-3 3M3 18h8"/></symbol>
+                <symbol id="g-diamond" viewBox="0 0 24 24"><path d="M12 2.5 21.5 12 12 21.5 2.5 12Z"/><path d="M12 7v10M7 12h10"/></symbol>
+                <symbol id="g-leaf" viewBox="0 0 24 24"><path d="M5 19C5 9 11 4 20 4c0 9-5 15-15 15Z"/><path d="M5 19 14 10"/></symbol>
+                <symbol id="g-star" viewBox="0 0 24 24"><path d="M12 2.5l2.4 7.1 7.1 2.4-7.1 2.4L12 21.5l-2.4-7.1-7.1-2.4 7.1-2.4Z"/></symbol>
+                <symbol id="g-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></symbol>
+            </defs>
+        </svg>
+
         <header class="nav">
             <div class="nav-inner">
-                <a class="wordmark" href="#top">Parth Jain</a>
+                <a class="wordmark" href="#top"><span class="sphere" aria-hidden="true"></span>Parth Jain</a>
                 <nav class="nav-links" aria-label="Sections">
                     <a href="#experience">Experience</a>
                     <a href="#projects">Projects</a>
@@ -42,20 +52,40 @@
                         <p class="lead"> A CSE student at UC Merced and research assistant.</p>
                         <div class="hero-actions">
                             <a class="btn" href="#projects">See my projects</a>
+                            <a class="btn btn-soft" href="Parth_Jain_Resume.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf" aria-hidden="true"></i>Resume</a>
                             <a class="btn btn-soft" href="https://github.com/parthgmjain" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>
                             <a class="btn btn-soft" href="https://www.linkedin.com/in/parth-jain05/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i>LinkedIn</a>
                         </div>
                     </div>
-                    <img class="hero-photo" src="images/parth-hero.jpg" width="1000" height="750" alt="Parth standing by a rocky stream in a forest">
+                    <div class="hero-visual">
+                        <div class="sun" aria-hidden="true"></div>
+                        <svg class="sil sil-kaladin" viewBox="0 0 420 480" aria-hidden="true" focusable="false">
+                            <path class="f" d="M206 150C164 148 112 170 58 236C88 230 112 236 130 252C104 260 84 276 70 300C112 284 152 282 182 290L200 262Z" stroke-width="2"/>
+                            <path d="M96 326L388 44" stroke-width="5"/>
+                            <path class="f" d="M398 34L378 70L362 54Z"/>
+                            <path d="M196 262L256 296L246 372" stroke-width="17"/>
+                            <path d="M246 372L270 378" stroke-width="12"/>
+                            <path d="M190 266L148 318L96 350" stroke-width="17"/>
+                            <path d="M96 350L78 364" stroke-width="12"/>
+                            <path d="M222 146L196 262" stroke-width="38"/>
+                            <path d="M208 160L164 194L134 180" stroke-width="13"/>
+                            <path d="M232 160L280 152L318 112" stroke-width="14"/>
+                            <path d="M222 130V146" stroke-width="14"/>
+                            <path d="M214 106C200 98 184 102 174 116" stroke-width="7"/>
+                            <circle class="f" cx="230" cy="114" r="20"/>
+                            <path class="syl" d="M352 70C300 36 230 56 242 108C254 160 346 150 334 212C322 266 222 254 172 304C132 344 156 402 112 434"/>
+                        </svg>
+                        <img class="hero-photo" src="images/parth-hero.jpg" width="1000" height="750" alt="Parth standing by a rocky stream in a forest">
+                    </div>
                 </div>
 
                 <div class="wrap folder" id="bio">
                     <nav class="tabs" aria-label="Jump to a section">
-                        <a class="tab t-lav" href="#experience">Experience</a>
-                        <a class="tab t-peach" href="#projects">Projects</a>
-                        <a class="tab t-mint" href="#education">Education</a>
-                        <a class="tab t-sky" href="#skills">Skills</a>
-                        <a class="tab t-pink" href="#activities">Activities</a>
+                        <a class="tab t-sapphire" href="#experience">Experience</a>
+                        <a class="tab t-ruby" href="#projects">Projects</a>
+                        <a class="tab t-emerald" href="#education">Education</a>
+                        <a class="tab t-amethyst" href="#skills">Skills</a>
+                        <a class="tab t-topaz" href="#activities">Activities</a>
                     </nav>
                     <div class="folder-front">
                         <h2 class="visually-hidden">About me</h2>
@@ -77,15 +107,15 @@
                                     <a class="social-btn" href="mailto:pjain8@ucmerced.edu" aria-label="Email Parth"><i class="fas fa-envelope" aria-hidden="true"></i></a>
                                 </div>
                             </div>
-                            <div class="tile tile-lav reveal" style="--i:2">
+                            <div class="tile tile-sapphire reveal" style="--i:2">
                                 <h3>Right now</h3>
                                 <p>Research Assistant in the Language, Learning, and Teaching Lab, building a computer vision model that recognizes hand gestures in children with disabilities.</p>
                             </div>
-                            <div class="tile tile-mint reveal" style="--i:3">
+                            <div class="tile tile-emerald reveal" style="--i:3">
                                 <h3>Last year</h3>
                                 <p>Studied abroad at the University of Copenhagen from August 2025 to June 2026.</p>
                             </div>
-                            <div class="tile tile-pink reveal" style="--i:4">
+                            <div class="tile tile-topaz reveal" style="--i:4">
                                 <img class="tile-pic" src="images/found/yosemite.jpg" width="675" height="900" loading="lazy" alt="Whitewater rushing between granite boulders on the Merced River in Yosemite">
                                 <h3>Off the keyboard</h3>
                                 <p>Hiking, cooking, video games, movies and shows, and reading, especially anything in the fantasy genre.</p>
@@ -96,33 +126,35 @@
             </section>
 
             <!-- Experience -->
-            <section class="band b-lav" id="experience">
+            <section class="band b-sapphire" id="experience">
                 <div class="wrap">
-                    <h2>Experience</h2>
+                    <h2><svg class="glyph glyph-h" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-wind"/></svg>Experience</h2>
                     <div class="cols-2">
                         <article class="win reveal">
-                            <div class="win-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>research-assistant.md</span></div>
+                            <div class="win-bar" aria-hidden="true"><span class="sphere"></span><svg class="glyph" viewBox="0 0 24 24"><use href="#g-wind"/></svg></div>
                             <div class="win-body">
                                 <h3>Research Assistant</h3>
                                 <p class="meta">Language, Learning, and Teaching Lab, UC Merced</p>
                                 <p class="date">Oct 2026 - Present</p>
                                 <ul>
-                                    <li>Developing a computer vision model in PyTorch and OpenCV to detect and classify hand gestures in children with disabilities, helping teachers adapt instruction</li>
-                                    <li>Training and iterating on models using Pinnacles, UC Merced's HPC cluster</li>
-                                    <li>Running experiments across gesture analysis, eye tracking, and memory studies, and supporting the lab from experiment design through full-stack application builds</li>
+                                    <li>Developing a PyTorch and OpenCV video model that uses 3D pose to detect and classify 20+ gestures in children with disabilities, helping teachers adapt instruction</li>
+                                    <li>Own the dataset's annotation and curation, hand-flagging every gesture occurrence across 3 videos (each almost an hour long, ~3 hours total), and run GPU training and inference optimization on Pinnacles, UC Merced's HPC cluster (Slurm)</li>
+                                    <li>Talked directly with the teachers who will use the gesture-analysis program; after they raised privacy concerns, decided on and built face blurring for the children</li>
+                                    <li>Supporting 5 cognitive science studies on early childhood development, the effects of bilingualism on education, and eye tracking, including experiment design</li>
                                 </ul>
                             </div>
                         </article>
                         <article class="win reveal" style="--i:1">
-                            <div class="win-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>quicken-intern.md</span></div>
+                            <div class="win-bar" aria-hidden="true"><span class="sphere"></span><svg class="glyph" viewBox="0 0 24 24"><use href="#g-wind"/></svg></div>
                             <div class="win-body">
                                 <h3>Web Development Intern</h3>
                                 <p class="meta">Quicken, Menlo Park, CA</p>
                                 <p class="date">May 2025 - Aug 2025</p>
                                 <ul>
-                                    <li>Independently built a Python-based AI chatbot framework that ingests CSV uploads and returns context-specific responses grounded in the uploaded data</li>
-                                    <li>Developed a modular table component on the BigCommerce API that renders product data with 12+ SKU-dependent sub-fields and auto-generates column sorters based on detected data types</li>
-                                    <li>Migrated 3 financial calculators (Retirement, Budget, 401(k)) to the Eleventy framework, making them 10x faster and consolidating shared code for easier maintenance</li>
+                                    <li>Built a Python-based AI chatbot framework that ingests CSV uploads and returns context-specific responses grounded in the uploaded data, storing the chatbot's data in DynamoDB; demoed and now used internally by a team of 10+</li>
+                                    <li>Built and deployed Quicken's internal tools website on AWS using S3 and Lambda + API Gateway, with REST endpoints that store consumer data in a MongoDB database running on AWS</li>
+                                    <li>Designed a modular table component on the BigCommerce API that renders product data with 12+ SKU-dependent sub-fields and auto-generates column sorters based on detected data types</li>
+                                    <li>Migrated 3 financial calculators (Retirement, Budget, 401(k)) deployed on Quicken's main website to the Eleventy framework, cutting the time to run the calculations and render the visualizations from 700 ms to 70 ms (10x faster) and consolidating shared code for easier maintenance; talked directly with users of the calculators</li>
                                 </ul>
                             </div>
                         </article>
@@ -131,10 +163,10 @@
             </section>
 
             <!-- Projects: names are the index, the preview card is the signature move -->
-            <section class="band b-peach" id="projects">
+            <section class="band b-ruby" id="projects">
                 <div class="wrap">
-                    <h2>Projects</h2>
-                    <p class="section-lead">Twelve builds. The bar on each card is how many hours it took, from a 24-hour hackathon to 175 hours of solo work.</p>
+                    <h2><svg class="glyph glyph-h" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-diamond"/></svg>Projects</h2>
+                    <p class="section-lead">Twelve builds. Each lit sphere is about 25 hours of work, from a 24-hour hackathon to 175 hours solo.</p>
 
                     <div class="filters" role="group" aria-label="Filter projects">
                         <button class="chip is-on" type="button" data-filter="all" aria-pressed="true">All</button>
@@ -147,128 +179,155 @@
                     <div class="work">
                         <div class="work-index">
                             <ul class="names names-big">
-                                <li data-cat="blockchain" data-file="carbex.sol">
-                                    <button class="name" type="button" aria-expanded="false">Carbex</button>
+                                <li data-cat="ai">
+                                    <button class="name" type="button" aria-expanded="false">Offerlog</button>
                                     <div class="detail">
-                                        <p class="d-tag">Blockchain</p>
-                                        <p class="d-hours" style="--h:0.27"><span class="bar" aria-hidden="true"><i></i></span><span class="hrs">48 hrs</span></p>
-                                        <p class="d-desc">A blockchain carbon-credit trading platform built at ETH Prague. Six Solidity contracts tokenize credits as ERC-1155 assets for trustless peer-to-peer trading at about 60k gas per transfer on Sepolia, with on-chain retirement tracking to prevent double-counting and fraud.</p>
-                                        <p class="d-stack">Solidity, Hardhat, Ethereum</p>
-                                        <a class="d-link" href="https://github.com/parthgmjain/Carbon-DEX" target="_blank" rel="noopener">View on GitHub</a>
+                                        <p class="d-tag">MCP and AI agents</p>
+                                        <p class="d-hours" style="--n:3"><span class="orbs" aria-hidden="true"><i></i></span><span class="hrs">80 hrs</span></p>
+                                        <p class="d-desc">An MCP server with 9 tools, now used by 20 users, that lets AI assistants like Claude Desktop log and update job applications, attach notes and recruiter contacts, find follow-ups, and draft emails without ever sending anything. A deny-by-default permission engine routes every call into an append-only Postgres audit log, so agents can add and update but never delete. A Next.js dashboard with Auth0 login handles review and API keys, and CI runs typecheck, lint, build, and 57 Vitest tests.</p>
+                                        <p class="d-stack">TypeScript, MCP SDK, Node.js, PostgreSQL, Next.js, Auth0</p>
+                                        <p class="d-links">
+                                            <a class="d-link" href="https://github.com/parthgmjain/Offerlog" target="_blank" rel="noopener">View on GitHub</a>
+                                            <a class="d-link" href="https://offerlog-phi.vercel.app" target="_blank" rel="noopener">Live site</a>
+                                        </p>
                                     </div>
                                 </li>
-                                <li data-cat="ai" data-file="posevision.py">
+                                <li data-cat="ai web">
+                                    <button class="name" type="button" aria-expanded="false">CondorCode</button>
+                                    <div class="detail">
+                                        <p class="d-tag">RAG and legal tech</p>
+                                        <p class="d-hours" style="--n:3"><span class="orbs" aria-hidden="true"><i></i></span><span class="hrs">70 hrs</span></p>
+                                        <p class="d-desc">A full-stack RAG app that answers California tenant-rights questions by quoting the exact Civil Code sections with citations and "as of" dates, and refuses when it has no source instead of guessing. Hybrid retrieval fuses pgvector search with Postgres full-text search, and an 11-question evaluation harness reports recall@5 of 89% and refusal accuracy of 100%. It runs on a free 512 MB tier by swapping PyTorch embeddings for fastembed (ONNX).</p>
+                                        <p class="d-stack">Python, FastAPI, PostgreSQL (pgvector), Next.js, TypeScript, Docker</p>
+                                        <p class="d-links">
+                                            <a class="d-link" href="https://github.com/parthgmjain/LeaseLens" target="_blank" rel="noopener">View on GitHub</a>
+                                            <a class="d-link" href="https://condorcode.vercel.app" target="_blank" rel="noopener">Live site</a>
+                                        </p>
+                                    </div>
+                                </li>
+                                <li data-cat="ai web">
+                                    <button class="name" type="button" aria-expanded="false">Ankr</button>
+                                    <div class="detail">
+                                        <p class="d-tag">Full-stack and ML, TechLabs</p>
+                                        <p class="d-hours" style="--n:6"><span class="orbs" aria-hidden="true"><i></i></span><span class="hrs">150 hrs</span></p>
+                                        <p class="d-desc">Led a team of 5 engineers building a full-stack admissions guidance platform covering 500+ universities and 2,000+ programs. Owned the AI/ML pipeline end to end, a hybrid KNN and context-based recommender that improved precision@5 by 30% over a KNN-only baseline, plus an automated scraper and AI enrichment pipeline, all containerized with Docker Compose.</p>
+                                        <p class="d-stack">FastAPI, React, Vite, PostgreSQL, scikit-learn, pandas, Docker</p>
+                                        <p class="d-links">
+                                            <a class="d-link" href="https://github.com/parthgmjain/TechLabs" target="_blank" rel="noopener">View on GitHub</a>
+                                        </p>
+                                    </div>
+                                </li>
+                                <li data-cat="ai">
                                     <button class="name" type="button" aria-expanded="false">PoseVision</button>
                                     <div class="detail">
                                         <p class="d-tag">Computer vision</p>
-                                        <p class="d-hours" style="--h:0.27"><span class="bar" aria-hidden="true"><i></i></span><span class="hrs">48 hrs</span></p>
+                                        <p class="d-hours" style="--n:2"><span class="orbs" aria-hidden="true"><i></i></span><span class="hrs">48 hrs</span></p>
                                         <p class="d-award"><i class="fas fa-trophy" aria-hidden="true"></i> 1st Place, SASE Hacks</p>
-                                        <p class="d-desc">Analyzes squat videos to detect 10 common form flaws at 30 FPS, extracting 33 body landmarks and joint angles with MediaPipe and OpenCV. Reached 90% flaw-detection accuracy on a team-built dataset of 70+ labeled videos and turns the data into personalized corrective feedback.</p>
+                                        <p class="d-desc">Analyzes squat videos to detect 10 common form flaws at 30 FPS, extracting 33 3D body landmarks and joint angles with MediaPipe and OpenCV. Reached 90% flaw-detection accuracy on a team-built dataset of 70+ labeled videos and turns the data into personalized corrective feedback.</p>
                                         <p class="d-stack">Python, MediaPipe, OpenCV, NumPy</p>
-                                        <a class="d-link" href="https://github.com/parthgmjain/PoseVision" target="_blank" rel="noopener">View on GitHub</a>
+                                        <p class="d-links">
+                                            <a class="d-link" href="https://github.com/parthgmjain/PoseVision" target="_blank" rel="noopener">View on GitHub</a>
+                                        </p>
                                     </div>
                                 </li>
-                                <li data-cat="ai web" data-file="techlabs.md">
-                                    <button class="name" type="button" aria-expanded="false">TechLabs</button>
-                                    <div class="detail">
-                                        <p class="d-tag">Full-stack and ML</p>
-                                        <p class="d-hours" style="--h:0.86"><span class="bar" aria-hidden="true"><i></i></span><span class="hrs">150 hrs</span></p>
-                                        <p class="d-desc">Led a team of 5 building a full-stack admissions guidance platform covering 500+ universities and 2,000+ programs. Owned the AI/ML pipeline, a hybrid KNN and context-based recommender that improved precision@5 by 30% over a KNN-only baseline, plus an automated scraper and AI enrichment pipeline, all containerized with Docker Compose.</p>
-                                        <p class="d-stack">FastAPI, React, Vite, PostgreSQL, scikit-learn, pandas, Docker</p>
-                                        <a class="d-link" href="https://github.com/parthgmjain/TechLabs" target="_blank" rel="noopener">View on GitHub</a>
-                                    </div>
-                                </li>
-                                <li data-cat="game" data-file="castlelot.gd">
+                                <li data-cat="game">
                                     <button class="name" type="button" aria-expanded="false">Castlelot</button>
                                     <div class="detail">
                                         <p class="d-tag">Game dev</p>
-                                        <p class="d-hours" style="--h:1"><span class="bar" aria-hidden="true"><i></i></span><span class="hrs">175 hrs</span></p>
-                                        <p class="d-desc">A solo-developed chess roguelike with a gambling economy: 49 playable pieces (43 custom), 17 run modifiers, and 4 difficulty tiers with procedural zone and boss generation. 6.9k lines of game logic are backed by 9.6k lines of tests at 75% coverage, with a greedy-search AI opponent and minimax and MCTS opponents in development.</p>
+                                        <p class="d-hours" style="--n:7"><span class="orbs" aria-hidden="true"><i></i></span><span class="hrs">175 hrs</span></p>
+                                        <p class="d-desc">A solo-developed chess roguelike with 49 playable pieces (43 custom), 17 run modifiers, and 4 difficulty tiers with procedural zone and boss generation. 6.9k lines of game logic across 56 scripts are backed by 9.6k lines of tests at 75% coverage, with a tiered AI opponent: greedy search, minimax, and MCTS.</p>
                                         <p class="d-stack">Godot, GDScript</p>
-                                        <a class="d-link" href="https://github.com/parthgmjain/Castlelot" target="_blank" rel="noopener">View on GitHub</a>
+                                        <p class="d-links">
+                                            <a class="d-link" href="https://github.com/parthgmjain/Castlelot" target="_blank" rel="noopener">View on GitHub</a>
+                                        </p>
                                     </div>
                                 </li>
                             </ul>
 
                             <h3 class="more-title">More builds</h3>
                             <ul class="names names-more">
-                                <li data-cat="ai" data-file="offerlog.ts">
-                                    <button class="name" type="button" aria-expanded="false">Offerlog</button>
-                                    <div class="detail">
-                                        <p class="d-tag">MCP and AI agents</p>
-                                        <p class="d-hours" style="--h:0.27"><span class="bar" aria-hidden="true"><i></i></span><span class="hrs">48 hrs</span></p>
-                                        <p class="d-desc">An MCP server that lets AI agents log, update, and track job applications through scoped tools with deny-by-default permissions: agents can add and update, but never delete or send anything. Every tool call lands in an append-only audit log, and a Next.js dashboard with Auth0 login and MFA handles review and deletions.</p>
-                                        <p class="d-stack">TypeScript, MCP SDK, PostgreSQL, Next.js, Tailwind, Auth0</p>
-                                        <a class="d-link" href="https://github.com/parthgmjain/Pipeline" target="_blank" rel="noopener">View on GitHub</a>
-                                    </div>
-                                </li>
-                                <li data-cat="ai" data-file="leaselens.py">
-                                    <button class="name" type="button" aria-expanded="false">LeaseLens</button>
-                                    <div class="detail">
-                                        <p class="d-tag">RAG and legal tech</p>
-                                        <p class="d-hours" style="--h:0.27"><span class="bar" aria-hidden="true"><i></i></span><span class="hrs">48 hrs</span></p>
-                                        <p class="d-desc">A RAG assistant that answers California tenant-rights questions for college students in plain English, citing the exact Civil Code section behind every answer and refusing when its sources don't cover the question. An evaluation harness measures recall@5, citation accuracy, and refusal correctness in CI on every push.</p>
-                                        <p class="d-stack">Python, FastAPI, PostgreSQL (pgvector), OpenAI API, Next.js, TypeScript</p>
-                                        <a class="d-link" href="https://github.com/parthgmjain/LeaseLens" target="_blank" rel="noopener">View on GitHub</a>
-                                    </div>
-                                </li>
-                                <li data-cat="ai web" data-file="credit-compass.py">
-                                    <button class="name" type="button" aria-expanded="false">Credit Compass</button>
-                                    <div class="detail">
-                                        <p class="d-tag">AI and fintech</p>
-                                        <p class="d-hours" style="--h:0.14"><span class="bar" aria-hidden="true"><i></i></span><span class="hrs">24 hrs</span></p>
-                                        <p class="d-award"><i class="fas fa-trophy" aria-hidden="true"></i> Alumni Choice Award, HackMerced</p>
-                                        <p class="d-desc">Personalized credit-building advice through a conversational interface powered by Letta and the OpenAI API, with a card recommendation engine over 15+ credit products and a dynamic 12-month credit timeline. Letta's memory keeps context across sessions, cutting repeated user input by 40%.</p>
-                                        <p class="d-stack">Python, Flask, Letta, OpenAI API</p>
-                                        <a class="d-link" href="https://github.com/parthgmjain/CreditCompass" target="_blank" rel="noopener">View on GitHub</a>
-                                    </div>
-                                </li>
-                                <li data-cat="web" data-file="cleantube.js">
-                                    <button class="name" type="button" aria-expanded="false">CleanTube</button>
-                                    <div class="detail">
-                                        <p class="d-tag">Chrome extension</p>
-                                        <p class="d-hours" style="--h:0.14"><span class="bar" aria-hidden="true"><i></i></span><span class="hrs">24 hrs</span></p>
-                                        <p class="d-desc">A Manifest V3 extension that lets you fully customize YouTube: keyword filtering on titles and channels plus 20 toggles for Shorts, comments, end cards, and autoplay. A MutationObserver reapplies filters across 7 page regions as content loads, with settings synced via chrome.storage.</p>
-                                        <p class="d-stack">JavaScript, Chrome Extensions API (MV3), HTML/CSS</p>
-                                        <a class="d-link" href="https://github.com/parthgmjain/Clean-Tube" target="_blank" rel="noopener">View on GitHub</a>
-                                    </div>
-                                </li>
-                                <li data-cat="web" data-file="pantry-panther.jsx">
+                                <li data-cat="web">
                                     <button class="name" type="button" aria-expanded="false">Pantry Panther</button>
                                     <div class="detail">
                                         <p class="d-tag">Web app</p>
-                                        <p class="d-hours" style="--h:0.14"><span class="bar" aria-hidden="true"><i></i></span><span class="hrs">24 hrs</span></p>
-                                        <p class="d-desc">A hackathon app that recommends recipes from a 15k-recipe dataset based on the ingredients you already have, ranking matches across 1,000+ unique ingredients in under 100 ms, with keyword search, cook-time and rating filters, and a saved-recipes list.</p>
-                                        <p class="d-stack">React, Vite, JavaScript, PapaParse</p>
-                                        <a class="d-link" href="https://github.com/parthgmjain/PantryPanther" target="_blank" rel="noopener">View on GitHub</a>
+                                        <p class="d-hours" style="--n:1"><span class="orbs" aria-hidden="true"><i></i></span><span class="hrs">24 hrs</span></p>
+                                        <p class="d-desc">A React recipe finder built at a 24-hour hackathon that ranks recipes by how many of their ingredients you already have. Custom hooks parse a 1.6 MB recipe CSV, clean ingredient text, and rank matches across 1,000+ unique ingredients, with filters for name, cook time, and rating. Deployed on Vercel, it peaked at 116 monthly users.</p>
+                                        <p class="d-stack">React, Vite, JavaScript, PapaParse, Vercel</p>
+                                        <p class="d-links">
+                                            <a class="d-link" href="https://github.com/parthgmjain/PantryPanther" target="_blank" rel="noopener">View on GitHub</a>
+                                            <a class="d-link" href="https://pantry-panther.vercel.app" target="_blank" rel="noopener">Live site</a>
+                                        </p>
                                     </div>
                                 </li>
-                                <li data-cat="web" data-file="recall-royale.py">
+                                <li data-cat="web">
+                                    <button class="name" type="button" aria-expanded="false">CleanTube</button>
+                                    <div class="detail">
+                                        <p class="d-tag">Chrome extension</p>
+                                        <p class="d-hours" style="--n:1"><span class="orbs" aria-hidden="true"><i></i></span><span class="hrs">24 hrs</span></p>
+                                        <p class="d-desc">A Manifest V3 extension that lets you fully customize YouTube: keyword filtering on titles and channels plus 20 toggles for Shorts, comments, end cards, and autoplay. A MutationObserver reapplies filters across 7 page regions as content loads, with settings synced via chrome.storage.</p>
+                                        <p class="d-stack">JavaScript, Chrome Extensions API (MV3), HTML/CSS</p>
+                                        <p class="d-links">
+                                            <a class="d-link" href="https://github.com/parthgmjain/Clean-Tube" target="_blank" rel="noopener">View on GitHub</a>
+                                        </p>
+                                    </div>
+                                </li>
+                                <li data-cat="web">
                                     <button class="name" type="button" aria-expanded="false">Recall Royale</button>
                                     <div class="detail">
                                         <p class="d-tag">Flask app</p>
-                                        <p class="d-hours" style="--h:0.14"><span class="bar" aria-hidden="true"><i></i></span><span class="hrs">24 hrs</span></p>
+                                        <p class="d-hours" style="--n:1"><span class="orbs" aria-hidden="true"><i></i></span><span class="hrs">24 hrs</span></p>
                                         <p class="d-desc">Led a team of 3 at Open Source Hackfest to build a gamified flashcard app. A 3-step deck builder sorts cards into easy, medium, and hard tiers and creates a dedicated SQLite table per subject, and a card-flip play mode adds scoring, a timer, and typed-answer checking.</p>
                                         <p class="d-stack">Python, Flask, SQLite, JavaScript, Jinja</p>
-                                        <a class="d-link" href="https://github.com/parthgmjain/Recall-Royale" target="_blank" rel="noopener">View on GitHub</a>
+                                        <p class="d-links">
+                                            <a class="d-link" href="https://github.com/parthgmjain/Recall-Royale" target="_blank" rel="noopener">View on GitHub</a>
+                                        </p>
                                     </div>
                                 </li>
-                                <li data-cat="web" data-file="personal-website.html">
+                                <li data-cat="ai web">
+                                    <button class="name" type="button" aria-expanded="false">Credit Compass</button>
+                                    <div class="detail">
+                                        <p class="d-tag">AI and fintech</p>
+                                        <p class="d-hours" style="--n:1"><span class="orbs" aria-hidden="true"><i></i></span><span class="hrs">24 hrs</span></p>
+                                        <p class="d-award"><i class="fas fa-trophy" aria-hidden="true"></i> Alumni Choice Award, HackMerced</p>
+                                        <p class="d-desc">Personalized credit-building advice through a conversational interface powered by Letta and the OpenAI API, with a card recommendation engine over 15+ credit products and a dynamic 12-month credit timeline. Letta's memory keeps context across sessions.</p>
+                                        <p class="d-stack">Python, Flask, Letta, OpenAI API</p>
+                                        <p class="d-links">
+                                            <a class="d-link" href="https://github.com/parthgmjain/CreditCompass" target="_blank" rel="noopener">View on GitHub</a>
+                                        </p>
+                                    </div>
+                                </li>
+                                <li data-cat="blockchain">
+                                    <button class="name" type="button" aria-expanded="false">Carbex</button>
+                                    <div class="detail">
+                                        <p class="d-tag">Blockchain</p>
+                                        <p class="d-hours" style="--n:2"><span class="orbs" aria-hidden="true"><i></i></span><span class="hrs">48 hrs</span></p>
+                                        <p class="d-desc">A blockchain carbon-credit trading platform built at ETH Prague. Six Solidity contracts tokenize credits as ERC-1155 assets for trustless peer-to-peer trading at about 60k gas per transfer on Sepolia, with tamper-proof ownership history and on-chain retirement tracking to prevent double-counting and fraud.</p>
+                                        <p class="d-stack">Solidity, Hardhat, Ethereum</p>
+                                        <p class="d-links">
+                                            <a class="d-link" href="https://github.com/parthgmjain/Carbon-DEX" target="_blank" rel="noopener">View on GitHub</a>
+                                        </p>
+                                    </div>
+                                </li>
+                                <li data-cat="web">
                                     <button class="name" type="button" aria-expanded="false">Personal Website</button>
                                     <div class="detail">
                                         <p class="d-tag">Web</p>
                                         <p class="d-desc">This site, built from scratch with plain HTML, CSS and JavaScript and redesigned several times along the way.</p>
                                         <p class="d-stack">HTML, CSS, JavaScript</p>
-                                        <a class="d-link" href="https://github.com/parthgmjain/personal_website" target="_blank" rel="noopener">View on GitHub</a>
+                                        <p class="d-links">
+                                            <a class="d-link" href="https://github.com/parthgmjain/personal_website" target="_blank" rel="noopener">View on GitHub</a>
+                                        </p>
                                     </div>
                                 </li>
-                                <li data-cat="game" data-file="blackjack.cpp">
+                                <li data-cat="game">
                                     <button class="name" type="button" aria-expanded="false">Blackjack</button>
                                     <div class="detail">
                                         <p class="d-tag">C++</p>
                                         <p class="d-desc">A command-line Blackjack game written in C++.</p>
                                         <p class="d-stack">C++</p>
-                                        <a class="d-link" href="https://github.com/parthgmjain/Blackjack" target="_blank" rel="noopener">View on GitHub</a>
+                                        <p class="d-links">
+                                            <a class="d-link" href="https://github.com/parthgmjain/Blackjack" target="_blank" rel="noopener">View on GitHub</a>
+                                        </p>
                                     </div>
                                 </li>
                             </ul>
@@ -276,7 +335,7 @@
 
                         <aside class="preview" aria-label="Project preview" aria-live="polite">
                             <div class="win">
-                                <div class="win-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="preview-file">carbex.sol</span></div>
+                                <div class="win-bar" aria-hidden="true"><span class="sphere"></span><svg class="glyph" viewBox="0 0 24 24"><use href="#g-diamond"/></svg></div>
                                 <div class="win-body preview-body"></div>
                             </div>
                         </aside>
@@ -285,16 +344,17 @@
             </section>
 
             <!-- Education: a ledger beside a picture of where the year abroad happened -->
-            <section class="band b-mint" id="education">
+            <section class="band b-emerald" id="education">
                 <div class="wrap">
-                    <h2>Education</h2>
+                    <h2><svg class="glyph glyph-h" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-leaf"/></svg>Education</h2>
                     <div class="edu">
                         <ul class="ledger">
                             <li class="reveal">
                                 <p class="date">2023 - May 2027</p>
                                 <h3>B.S. in Computer Science &amp; Engineering</h3>
                                 <p class="meta">University of California, Merced</p>
-                                <p>Coursework: Machine Learning A &amp; B, Web Recommenders, Numerical Optimisation, Robotic Experiments, Program Analysis and Transformation, Algorithm Design and Analysis, Data Structures, Computer Organization, Discrete Math.</p>
+                                <p>Coursework: Machine Learning A &amp; B, Web Recommenders, Numerical Optimization, Robotic Experiments (ROS), Program Analysis and Transformation, Algorithm Design and Analysis, Data Structures, Computer Organization, Discrete Math.</p>
+                                <p>Robotics coursework topics: state estimation, SLAM/odometry, 3D reconstruction.</p>
                             </li>
                             <li class="reveal" style="--i:1">
                                 <p class="date">Aug 2025 - Jun 2026</p>
@@ -309,6 +369,16 @@
                         </ul>
                         <figure class="edu-pic reveal">
                             <img src="images/found/copenhagen.jpg" width="1000" height="750" loading="lazy" alt="Colourful townhouses and wooden sailing ships along the Nyhavn canal in Copenhagen">
+                            <svg class="sil sil-shallan" viewBox="0 0 220 500" aria-hidden="true" focusable="false">
+                                <path d="M88 62C84 100 92 150 84 200" stroke-width="12"/>
+                                <path d="M124 60C150 90 150 150 138 214" stroke-width="12"/>
+                                <path class="f" d="M80 100Q106 92 132 100L126 200L178 444H34L86 200Z" stroke-width="2"/>
+                                <path d="M84 110L50 162L34 196" stroke-width="15"/>
+                                <path class="f" d="M10 176L52 168L60 222L16 232Z" stroke-width="2"/>
+                                <path d="M130 110L158 170L150 224" stroke-width="15"/>
+                                <circle class="f" cx="150" cy="228" r="11"/>
+                                <circle class="f" cx="106" cy="66" r="19"/>
+                            </svg>
                             <figcaption>Nyhavn, Copenhagen</figcaption>
                         </figure>
                     </div>
@@ -316,40 +386,46 @@
             </section>
 
             <!-- Skills: one window, one row per group -->
-            <section class="band b-sky" id="skills">
+            <section class="band b-amethyst" id="skills">
                 <div class="wrap">
-                    <h2>Skills</h2>
+                    <h2><svg class="glyph glyph-h" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-star"/></svg>Skills</h2>
                     <div class="win reveal">
-                        <div class="win-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>skills.json</span></div>
+                        <div class="win-bar" aria-hidden="true"><span class="sphere"></span><svg class="glyph" viewBox="0 0 24 24"><use href="#g-star"/></svg></div>
                         <div class="win-body skills-body">
                             <div class="skill-row">
                                 <h3>languages</h3>
                                 <ul class="chips">
-                                    <li>Python</li><li>C++</li><li>C</li><li>C#</li><li>Java</li><li>JavaScript</li><li>TypeScript</li><li>SQL</li><li>GDScript</li><li>Solidity</li><li>Assembly</li><li>MATLAB</li><li>HTML/CSS</li>
+                                    <li>Python</li><li>C++</li><li>C#</li><li>Assembly</li><li>C</li><li>Java</li><li>JavaScript</li><li>TypeScript</li><li>SQL</li><li>GDScript</li><li>Solidity</li><li>MATLAB</li><li>HTML/CSS</li>
                                 </ul>
                             </div>
                             <div class="skill-row">
                                 <h3>ml-and-ai</h3>
                                 <ul class="chips">
-                                    <li>PyTorch</li><li>TensorFlow</li><li>scikit-learn</li><li>NumPy</li><li>pandas</li><li>Hugging Face</li><li>OpenCV</li><li>MediaPipe</li><li>FAISS</li><li>sentence-transformers</li><li>pgvector</li><li>LangChain</li><li>Letta</li><li>OpenAI API</li><li>MCP</li>
+                                    <li>PyTorch</li><li>TensorFlow</li><li>scikit-learn</li><li>NumPy</li><li>pandas</li><li>Hugging Face</li><li>OpenCV</li><li>MediaPipe</li><li>FAISS</li><li>sentence-transformers</li><li>pgvector</li><li>fastembed (ONNX)</li><li>BAAI bge embeddings</li><li>hybrid search (reciprocal rank fusion)</li><li>LangChain</li><li>Letta</li><li>OpenAI API</li><li>Groq API</li><li>MCP</li>
+                                </ul>
+                            </div>
+                            <div class="skill-row">
+                                <h3>3d-and-robotics</h3>
+                                <ul class="chips">
+                                    <li>3D pose estimation</li><li>LiDAR</li><li>point clouds</li><li>depth cameras</li><li>SLAM/odometry</li><li>3D reconstruction</li><li>ROS</li><li>Raspberry Pi</li>
                                 </ul>
                             </div>
                             <div class="skill-row">
                                 <h3>frameworks</h3>
                                 <ul class="chips">
-                                    <li>React</li><li>Next.js</li><li>Tailwind</li><li>Vite</li><li>Node.js</li><li>Express</li><li>Flask</li><li>FastAPI</li><li>Jinja</li><li>Eleventy</li><li>ROS</li><li>OpenGL</li><li>Hardhat</li><li>Godot</li>
+                                    <li>React</li><li>Next.js</li><li>Tailwind</li><li>Vite</li><li>Node.js</li><li>Express</li><li>Flask</li><li>FastAPI</li><li>Pydantic</li><li>REST APIs</li><li>Jinja</li><li>Eleventy</li><li>OpenGL</li><li>Hardhat</li><li>Godot</li>
                                 </ul>
                             </div>
                             <div class="skill-row">
                                 <h3>databases</h3>
                                 <ul class="chips">
-                                    <li>PostgreSQL</li><li>SQLite</li>
+                                    <li>PostgreSQL</li><li>MongoDB</li><li>DynamoDB</li><li>SQLite</li>
                                 </ul>
                             </div>
                             <div class="skill-row">
                                 <h3>tools</h3>
                                 <ul class="chips">
-                                    <li>Docker</li><li>Docker Compose</li><li>Git/GitHub</li><li>GitHub Actions (CI/CD)</li><li>Linux</li><li>HPC (Slurm)</li><li>Auth0</li><li>Chrome Extensions API</li><li>Jupyter Notebook</li><li>Autodesk Inventor</li><li>Claude Code</li><li>Cursor</li><li>GitHub Copilot</li>
+                                    <li>AWS (S3, Lambda, API Gateway, DynamoDB)</li><li>Vercel</li><li>Render</li><li>Neon</li><li>Vitest</li><li>Zod</li><li>pytest</li><li>ruff</li><li>uv</li><li>Docker</li><li>Docker Compose</li><li>Kubernetes</li><li>Git/GitHub</li><li>GitHub Actions (CI/CD)</li><li>Linux</li><li>GPU training on HPC (Slurm)</li><li>Auth0</li><li>Chrome Extensions API</li><li>Jupyter Notebook</li><li>Autodesk Inventor</li><li>Claude Code</li><li>Cursor</li><li>GitHub Copilot</li>
                                 </ul>
                             </div>
                             <div class="skill-row">
@@ -364,16 +440,16 @@
             </section>
 
             <!-- Activities: plain text blocks beside a picture of the campus -->
-            <section class="band b-pink" id="activities">
+            <section class="band b-topaz" id="activities">
                 <div class="wrap">
-                    <h2>Activities</h2>
+                    <h2><svg class="glyph glyph-h" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-sun"/></svg>Activities</h2>
                     <div class="act">
                         <div class="act-list">
                             <article class="reveal">
                                 <h3>Farm Robotics Challenge</h3>
                                 <p class="date">Aug 2024 - May 2025</p>
                                 <p class="meta">Software (Sensors &amp; Computer Vision)</p>
-                                <p>Developed C++ sensor integration and computer vision software for an autonomous drone built to improve pesticide and herbicide distribution on farms.</p>
+                                <p>Wrote C++ weed-detection computer vision that runs on a Raspberry Pi aboard an autonomous drone built to improve pesticide and herbicide distribution on farms, and integrated the drone's sensors through ROS, fusing multiple detectors and sensors into one detection pipeline.</p>
                             </article>
                             <article class="reveal" style="--i:1">
                                 <h3>Battery Workforce Challenge</h3>
@@ -384,14 +460,14 @@
                             <article class="reveal" style="--i:2">
                                 <h3>AIAA Design/Build/Fly</h3>
                                 <p class="date">Aug 2023 - Jan 2025</p>
-                                <p class="meta">Hardware &amp; Aerodynamics</p>
-                                <p>Built and refined wing structures for a competition aircraft on a 10-person team, performed the aerodynamics calculations behind the wing design, and contributed to the aircraft's supporting code.</p>
+                                <p class="meta">Computer Vision, Hardware &amp; Aerodynamics</p>
+                                <p>Built computer vision that detects checkpoints and key landmarks so the team's competition aircraft can trigger its in-flight actions. Also built and refined the wing on a 10-person team, performed the aerodynamics calculations behind the wing design, and contributed to the supporting code.</p>
                             </article>
                             <article class="reveal" style="--i:3">
                                 <h3>Theta Tau</h3>
                                 <p class="date">Aug 2024 - May 2025</p>
                                 <p class="meta">Professional Engineering Fraternity</p>
-                                <p>Served as Scholarship Chair (Jan - May 2025) and previously as Community Service &amp; Brotherhood Chair (Aug 2024 - Jan 2025).</p>
+                                <p>Scholarship Chair (Jan - May 2025): ran a study program and a peer tutoring program. Community Service &amp; Brotherhood Chair (Aug 2024 - Jan 2025): ran lake cleanups, an engineering-projects program with UC Merced's ECEC childcare center, a school-supply drive for children in Africa, and letters to elderly residents, and organized chapter events like a Friendsgiving and a Secret Santa.</p>
                             </article>
                         </div>
                         <figure class="act-pic reveal">
@@ -407,15 +483,31 @@
         <footer class="back">
             <div class="wrap">
                 <div class="postcard">
+                    <svg class="sil sil-dalinar" viewBox="0 0 260 520" aria-hidden="true" focusable="false">
+                        <path class="f" d="M62 112C28 160 18 300 8 446L48 436Z" stroke-width="2"/>
+                        <path class="f" d="M60 108Q110 94 160 108L154 232L182 438H38L66 232Z" stroke-width="2"/>
+                        <path d="M82 438V486M138 438V486" stroke-width="26"/>
+                        <path d="M62 124L54 200L60 266" stroke-width="17"/>
+                        <path d="M158 124L186 190L196 218" stroke-width="18"/>
+                        <path d="M170 226H224" stroke-width="8"/>
+                        <circle class="f" cx="197" cy="206" r="8"/>
+                        <path d="M197 212V228" stroke-width="7"/>
+                        <path class="f" d="M184 230H210L205 380L197 512L189 380Z" stroke-width="1"/>
+                        <path d="M110 84V110" stroke-width="16"/>
+                        <circle class="f" cx="110" cy="66" r="21"/>
+                    </svg>
+                    <div class="back-glow" aria-hidden="true"></div>
                     <div class="postcard-body">
                         <div class="message">
                             <h2>Hiring new grads?</h2>
                             <p>I graduate in May 2027 with a B.S. in Computer Science &amp; Engineering and I'm looking for full-time software engineering roles. Email me and I'll reply fast.</p>
+                            <p class="creed">Journey before destination.</p>
                         </div>
                         <div class="address">
                             <img class="stamp" src="images/parth-stamp.jpg" width="264" height="352" alt="Parth smiling at the camera" loading="lazy">
                             <ul>
                                 <li><a href="mailto:pjain8@ucmerced.edu">pjain8@ucmerced.edu</a></li>
+                                <li><a href="Parth_Jain_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></li>
                                 <li><a href="https://github.com/parthgmjain" target="_blank" rel="noopener">github.com/parthgmjain</a></li>
                                 <li><a href="https://www.linkedin.com/in/parth-jain05/" target="_blank" rel="noopener">linkedin.com/in/parth-jain05</a></li>
                                 <li>Cupertino, CA</li>
@@ -445,6 +537,53 @@
                     reveals.forEach(function (el) { el.classList.add('in'); });
                 }
 
+                // Bands: the strata along each section's top edge sweep in once.
+                var bands = document.querySelectorAll('.band');
+                if ('IntersectionObserver' in window && !reduce) {
+                    var bio = new IntersectionObserver(function (entries) {
+                        entries.forEach(function (e) {
+                            if (e.isIntersecting) { e.target.classList.add('in'); bio.unobserve(e.target); }
+                        });
+                    }, { rootMargin: '0px 0px -12% 0px' });
+                    bands.forEach(function (b) { bio.observe(b); });
+                } else {
+                    bands.forEach(function (b) { b.classList.add('in'); });
+                }
+
+                // Hero: a few motes of Stormlight drift upward.
+                var motes = document.createElement('div');
+                motes.className = 'motes';
+                motes.setAttribute('aria-hidden', 'true');
+                for (var m = 0; m < 8; m++) {
+                    var mote = document.createElement('i');
+                    mote.style.setProperty('--x', (4 + Math.random() * 92).toFixed(1) + '%');
+                    mote.style.setProperty('--s', (2 + Math.random() * 3).toFixed(1) + 'px');
+                    mote.style.setProperty('--d', (9 + Math.random() * 9).toFixed(1) + 's');
+                    mote.style.setProperty('--w', (-Math.random() * 14).toFixed(1) + 's');
+                    mote.style.setProperty('--dx', (Math.random() * 60 - 30).toFixed(0) + 'px');
+                    motes.appendChild(mote);
+                }
+                if (!reduce) { document.querySelector('.hero').appendChild(motes); }
+
+                // Silhouettes drift a little against the scroll.
+                var sils = Array.prototype.slice.call(document.querySelectorAll('.sil'));
+                var ticking = false;
+                function drift() {
+                    ticking = false;
+                    var vh = window.innerHeight;
+                    sils.forEach(function (el) {
+                        var r = el.getBoundingClientRect();
+                        var d = ((r.top + r.height / 2) - vh / 2) * -0.06;
+                        el.style.setProperty('--drift', Math.max(-30, Math.min(30, d)).toFixed(1) + 'px');
+                    });
+                }
+                if (!reduce) {
+                    window.addEventListener('scroll', function () {
+                        if (!ticking) { ticking = true; window.requestAnimationFrame(drift); }
+                    }, { passive: true });
+                    drift();
+                }
+
                 // Nav: mark the section currently in view.
                 var links = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
                 var targets = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
@@ -462,7 +601,6 @@
                 var work = document.querySelector('.work');
                 var rows = Array.prototype.slice.call(work.querySelectorAll('.names li'));
                 var previewBody = work.querySelector('.preview-body');
-                var previewFile = work.querySelector('.preview-file');
                 var desktop = window.matchMedia('(min-width: 900px)');
                 var active = null;
 
@@ -473,7 +611,6 @@
                     if (desktop.matches) {
                         var swap = function () {
                             previewBody.innerHTML = detail.innerHTML;
-                            previewFile.textContent = li.getAttribute('data-file');
                             previewBody.classList.remove('is-swapping');
                         };
                         if (reduce) { swap(); } else {
